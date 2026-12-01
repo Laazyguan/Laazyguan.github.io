@@ -2,6 +2,116 @@
   "updatedAt": "2026-12-01",
   "jobs": [
     {
+      "id": "ant-lingbo-overseas-market",
+      "titleZh": "海外市场专家-具身智能方向",
+      "titleEn": "Overseas Market Expert, Embodied AI",
+      "company": "Ant Group",
+      "companyUrl": null,
+      "companyBlurbZh": "蚂蚁集团旗下灵波科技，专注具身智能方向，研发机器人通用大脑、空间智能等模型及机器人本体。",
+      "companyBlurbEn": "Lingbo Tech, part of Ant Group, focuses on embodied AI, building models such as a general-purpose robot brain and spatial intelligence, as well as robot hardware.",
+      "location": "Shanghai",
+      "locationZh": "上海",
+      "typeZh": null,
+      "typeEn": null,
+      "salary": null,
+      "descZh": "负责日本、韩国、新加坡、中东市场的具身智能产品 GTM 与数字营销获客",
+      "descEn": "Own GTM and digital-marketing lead generation for embodied AI products in Japan, Korea, Singapore and the Middle East.",
+      "requirementsZh": [
+        "8 年以上相关经验"
+      ],
+      "requirementsEn": [
+        "8+ years of relevant experience"
+      ],
+      "niceZh": [],
+      "niceEn": [],
+      "tags": [
+        "GTM",
+        "B2B Marketing",
+        "LinkedIn Ads",
+        "Webinar",
+        "Embodied AI",
+        "English native",
+        "Japanese/Korean plus"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": null,
+      "trending": true,
+      "logo": null
+    },
+    {
+      "id": "ant-lingbo-rd-pmo",
+      "titleZh": "研发交付体系PMO-具身智能方向",
+      "titleEn": "R&D Delivery PMO, Embodied AI",
+      "company": "Ant Group",
+      "companyUrl": null,
+      "companyBlurbZh": "蚂蚁集团旗下灵波科技，专注具身智能方向，研发机器人通用大脑、空间智能等模型及机器人本体。",
+      "companyBlurbEn": "Lingbo Tech, part of Ant Group, focuses on embodied AI, building models such as a general-purpose robot brain and spatial intelligence, as well as robot hardware.",
+      "location": "Shanghai",
+      "locationZh": "上海",
+      "typeZh": null,
+      "typeEn": null,
+      "salary": null,
+      "descZh": "搭建模型及机器人本体研发交付流程、指标和工具链",
+      "descEn": "Build the R&D delivery process, metrics and toolchain for models and robot hardware.",
+      "requirementsZh": [
+        "3 年以上相关经验"
+      ],
+      "requirementsEn": [
+        "3+ years of relevant experience"
+      ],
+      "niceZh": [],
+      "niceEn": [],
+      "tags": [
+        "PMO",
+        "Delivery",
+        "Robotics",
+        "Mechatronics",
+        "PMP"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": null,
+      "trending": true,
+      "logo": null
+    },
+    {
+      "id": "ant-lingbo-delivery-pm",
+      "titleZh": "商业化交付项目经理-具身智能方向",
+      "titleEn": "Commercial Delivery Project Manager, Embodied AI",
+      "company": "Ant Group",
+      "companyUrl": null,
+      "companyBlurbZh": "蚂蚁集团旗下灵波科技，专注具身智能方向，研发机器人通用大脑、空间智能等模型及机器人本体。",
+      "companyBlurbEn": "Lingbo Tech, part of Ant Group, focuses on embodied AI, building models such as a general-purpose robot brain and spatial intelligence, as well as robot hardware.",
+      "location": "Shanghai",
+      "locationZh": "上海",
+      "typeZh": null,
+      "typeEn": null,
+      "salary": null,
+      "descZh": "负责 To B 具身智能客户项目全周期交付",
+      "descEn": "Own end-to-end delivery of To B embodied AI customer projects.",
+      "requirementsZh": [
+        "3 年以上相关经验"
+      ],
+      "requirementsEn": [
+        "3+ years of relevant experience"
+      ],
+      "niceZh": [],
+      "niceEn": [],
+      "tags": [
+        "Project Management",
+        "To B Delivery",
+        "Robotics",
+        "Autonomous Driving",
+        "PMP"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": null,
+      "trending": true,
+      "logo": null
+    },
+    {
       "id": "copula-agent-posttrain-data",
       "titleZh": "Agent 后训练数据算法工程师 #180383",
       "titleEn": "Agent Post-training Data Algorithm Engineer #180383",
