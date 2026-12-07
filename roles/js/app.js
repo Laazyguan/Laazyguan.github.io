@@ -19,6 +19,7 @@
       loc_us: "美国",
       loc_cn: "中国",
       loc_all: "全部地点",
+      loc_tbd: "地点待确认",
       type_label: "类型",
       salary_na: "面议",
       browse_home: "首页",
@@ -43,6 +44,7 @@
       loc_us: "U.S.",
       loc_cn: "China",
       loc_all: "All locations",
+      loc_tbd: "Location TBD",
       type_label: "Type",
       salary_na: "DOE",
       browse_home: "Home",
@@ -99,6 +101,15 @@
     const s = String(id || "");
     for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
     return TONES[h % TONES.length];
+  }
+
+
+  function rawLoc(job) {
+    return pick(job, "locationZh", "location") || job.location || "";
+  }
+
+  function displayLoc(job) {
+    return rawLoc(job) || t("loc_tbd");
   }
 
   function locBucket(job) {
@@ -257,8 +268,8 @@
 
   function trendCardHtml(j, i) {
     const title = pick(j, "titleZh", "titleEn");
-    const loc = pick(j, "locationZh", "location") || j.location || "";
-    const figure = j.salary || loc || t("salary_na");
+    const loc = displayLoc(j);
+    const figure = j.salary || rawLoc(j) || t("salary_na");
     return `<a class="trend-card" href="${detailHref(j.id)}">
           ${markHtml(j, "trend-art")}
           <div class="trend-meta">
@@ -303,9 +314,9 @@
       el.innerHTML = jobs
         .map((j) => {
           const title = pick(j, "titleZh", "titleEn");
-          const loc = pick(j, "locationZh", "location") || j.location || "";
+          const loc = displayLoc(j);
           const type = pick(j, "typeZh", "typeEn");
-          const figure = j.salary || loc || t("salary_na");
+          const figure = j.salary || rawLoc(j) || t("salary_na");
           return `<a class="job-card" href="${detailHref(j.id)}">
             ${markHtml(j, "avatar")}
             <div class="job-card-title">${escapeHtml(title)}</div>
@@ -321,7 +332,7 @@
     const rows = jobs
       .map((j) => {
         const title = pick(j, "titleZh", "titleEn");
-        const loc = pick(j, "locationZh", "location") || j.location || "";
+        const loc = displayLoc(j);
         const type = pick(j, "typeZh", "typeEn");
         const figure = j.salary || t("salary_na");
         const href = detailHref(j.id);
@@ -483,6 +494,8 @@
     getTheme,
     setTheme,
     pick,
+    rawLoc,
+    displayLoc,
     initials,
     ticker,
     toneFor,

@@ -137,6 +137,7 @@
         jobs_empty: "暂无公开岗位。把 JD 发给我后会更新到这里。",
         jobs_updated_prefix: "更新于 ",
         browse_all: "浏览全部岗位",
+        loc_tbd: "地点待确认",
         salary_na: "面议",
         contact_title: "联系",
         contact_body: "欢迎通过 LinkedIn 联系，或把简历与意向岗位发给我。",
@@ -165,6 +166,7 @@
         jobs_empty: "No open roles listed yet. Send a JD and I’ll post it here.",
         jobs_updated_prefix: "Updated ",
         browse_all: "Browse all roles",
+        loc_tbd: "Location TBD",
         salary_na: "DOE",
         contact_title: "Contact",
         contact_body: "Reach out on LinkedIn, or share your resume and target roles.",
@@ -229,8 +231,9 @@
         let list = jobs.slice();
         const card = (j, hidden) => {
           const title = lang === "zh" ? (j.titleZh || j.titleEn || "") : (j.titleEn || j.titleZh || "");
-          const loc = lang === "zh" ? (j.locationZh || j.location || "") : (j.location || j.locationZh || "");
-          const figure = j.salary || loc || i18n[lang].salary_na;
+          const locRaw = lang === "zh" ? (j.locationZh || j.location || "") : (j.location || j.locationZh || "");
+          const loc = locRaw || i18n[lang].loc_tbd;
+          const figure = j.salary || locRaw || i18n[lang].salary_na;
           const attrs = hidden ? ' tabindex="-1" aria-hidden="true"' : '';
           return `<a class="home-role-card" href="roles/detail.html?id=${encodeURIComponent(j.id)}"${attrs}>
             ${logoSrc(j)

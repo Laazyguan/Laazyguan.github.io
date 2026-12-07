@@ -83,14 +83,14 @@
     }
 
     const title = A.pick(job, "titleZh", "titleEn");
-    const loc = A.pick(job, "locationZh", "location") || job.location || "";
+    const loc = A.displayLoc(job);
     const type = A.pick(job, "typeZh", "typeEn");
     const desc = A.pick(job, "descZh", "descEn");
     const req = A.getLang() === "zh" ? job.requirementsZh || job.requirementsEn : job.requirementsEn || job.requirementsZh;
     const nice = A.getLang() === "zh" ? job.niceZh || job.niceEn : job.niceEn || job.niceZh;
     const blurb = A.pick(job, "companyBlurbZh", "companyBlurbEn");
     const hint = A.pick(job, "applyHintZh", "applyHintEn");
-    const figureMain = job.salary || loc || c("salary_na");
+    const figureMain = job.salary || A.rawLoc(job) || c("salary_na");
     const figureSub = job.salary ? loc : c("figure_loc");
     const tags = (job.tags || [])
       .map((t) => `<span class="tag">${A.escapeHtml(t)}</span>`)
