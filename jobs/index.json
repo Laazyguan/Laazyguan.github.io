@@ -1,6 +1,47 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "jobs": [
+    {
+      "id": "dyna-head-us-manufacturing",
+      "titleZh": "美国制造负责人",
+      "titleEn": "Head of US Manufacturing",
+      "company": "Dyna Robotics",
+      "companyUrl": "https://www.dyna.co",
+      "companyBlurbZh": "通用机器人公司，自研具身 AI 基础模型，商用机器人用于酒店、物流、工厂场景。",
+      "companyBlurbEn": "General-purpose robotics company building its own embodied-AI foundation models; commercial robots deployed in hotels, logistics and factories.",
+      "location": "Redwood City, CA (primary) / Austin, TX",
+      "locationZh": "美国 · 加州 Redwood City（主要）/ 得克萨斯州 Austin",
+      "typeZh": "全职（现场办公）",
+      "typeEn": "Full-time (on-site)",
+      "salary": "$250K – $350K + equity",
+      "descZh": "负责搭建美国制造体系：管理代工厂，将海外生产流程转移到美国，建设总装与测试产线，并领导 NPI、质量与测试团队。",
+      "descEn": "Build out US manufacturing: manage contract manufacturers, transfer overseas production processes to the US, build final assembly and test lines, and lead NPI, quality and test teams.",
+      "requirementsZh": [
+        "10 年以上复杂机电产品制造管理经验"
+      ],
+      "requirementsEn": [
+        "10+ years managing manufacturing of complex electromechanical products."
+      ],
+      "niceZh": [],
+      "niceEn": [],
+      "tags": [
+        "Contract Manufacturing",
+        "NPI",
+        "Volume Ramp",
+        "Final Assembly & Test",
+        "Factory Build-out",
+        "Asia Supply Chain",
+        "MES/ERP/PLM",
+        "ISO 9001",
+        "Lean",
+        "Robotics Manufacturing"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": "https://jobs.ashbyhq.com/dyna-robotics/28c07463-3d1f-4b16-a5e3-1c2f449b3ab3",
+      "trending": false,
+      "logo": null
+    },
     {
       "id": "agentic-lab-model-routing",
       "titleZh": "高级技术员工（模型路由）",
