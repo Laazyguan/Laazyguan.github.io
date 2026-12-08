@@ -2,6 +2,47 @@
   "updatedAt": "2026-12-08",
   "jobs": [
     {
+      "id": "naiveai-overseas-sales",
+      "titleZh": "海外销售（大模型 API / 定制模型）",
+      "titleEn": "Overseas Sales (LLM API / Custom Models)",
+      "company": "NaiveAI",
+      "companyUrl": null,
+      "companyBlurbZh": "用 AI 构建前沿 AI 的实验室，首个模型 Naive-N0.5-Flash 开放权重、原生支持 100 万 token 上下文，面向编程和 AI 研发。",
+      "companyBlurbEn": "A lab using AI to build frontier AI. Its first model, Naive-N0.5-Flash, has open weights and native 1M-token context, and is aimed at coding and AI R&D.",
+      "location": null,
+      "locationZh": null,
+      "typeZh": null,
+      "typeEn": null,
+      "salary": null,
+      "descZh": "NaiveAI 最早一批海外销售之一。开拓海外企业客户，推动模型 API 采用和定制模型项目，负责从 POC 到签约、回款的全流程。",
+      "descEn": "One of NaiveAI's earliest overseas sales hires. Develops overseas enterprise customers and drives model API adoption and custom-model projects, owning the full cycle from POC through contract signing and payment collection.",
+      "requirementsZh": [
+        "有海外 B2B 销售经验（LLM API、MaaS 或平台销售，或企业模型定制）",
+        "英文流利"
+      ],
+      "requirementsEn": [
+        "Overseas B2B sales experience (LLM API, MaaS or platform sales, or enterprise model customization)",
+        "Fluent English"
+      ],
+      "niceZh": [],
+      "niceEn": [],
+      "tags": [
+        "Enterprise Sales",
+        "B2B",
+        "LLM API",
+        "MaaS",
+        "Custom Model",
+        "POC",
+        "Overseas Market",
+        "English"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": null,
+      "trending": false,
+      "logo": null
+    },
+    {
       "id": "ant-lingbo-reliability-sim",
       "titleZh": "灵波科技-机器人可靠性仿真工程师-具身智能方向",
       "titleEn": "Robot Reliability Simulation Engineer (Embodied AI)",
