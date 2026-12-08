@@ -2,6 +2,49 @@
   "updatedAt": "2026-12-08",
   "jobs": [
     {
+      "id": "ant-lingbo-reliability-sim",
+      "titleZh": "机器人可靠性仿真工程师（具身智能方向）",
+      "titleEn": "Robot Reliability Simulation Engineer (Embodied AI)",
+      "company": "Ant Group",
+      "companyUrl": null,
+      "companyBlurbZh": "蚂蚁集团旗下灵波科技，专注具身智能方向，研发机器人通用大脑、空间智能等模型及机器人本体。",
+      "companyBlurbEn": "Lingbo Tech, part of Ant Group, focuses on embodied AI, building models such as a general-purpose robot brain and spatial intelligence, as well as robot hardware.",
+      "location": "Shanghai",
+      "locationZh": "上海",
+      "typeZh": null,
+      "typeEn": null,
+      "salary": null,
+      "descZh": "负责人形机器人整机结构的可靠性仿真（动力学、静力学、模态与振动分析、拓扑优化与轻量化），并核对仿真结果与实物测试是否一致。",
+      "descEn": "Reliability simulation of the full structure of humanoid robots (dynamics, statics, modal and vibration analysis, topology optimization and lightweighting), plus checking that simulation results agree with physical tests.",
+      "requirementsZh": [
+        "硕士及以上学历",
+        "5 年以上结构仿真经验"
+      ],
+      "requirementsEn": [
+        "Master's degree or above",
+        "5+ years of structural simulation experience"
+      ],
+      "niceZh": [],
+      "niceEn": [],
+      "tags": [
+        "FEA",
+        "Abaqus",
+        "OptiStruct",
+        "ANSYS",
+        "HyperMesh",
+        "LS-DYNA",
+        "ADAMS",
+        "Fatigue Analysis",
+        "Humanoid Robot",
+        "Structural Simulation"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": null,
+      "trending": false,
+      "logo": null
+    },
+    {
       "id": "dyna-head-us-manufacturing",
       "titleZh": "美国制造负责人",
       "titleEn": "Head of US Manufacturing",
