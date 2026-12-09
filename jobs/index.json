@@ -2,6 +2,87 @@
   "updatedAt": "2026-12-09",
   "jobs": [
     {
+      "id": "acrab-embedded-boot-bsp",
+      "titleZh": "嵌入式软件工程师（Boot/BSP）",
+      "titleEn": "Embedded Software Engineer (Boot/BSP)",
+      "company": "Acrab AI",
+      "companyUrl": null,
+      "companyBlurbZh": "做个人 AI 计算机：端侧小模型与云端前沿模型协同、端侧 agent，应用场景包括车载座舱。",
+      "companyBlurbEn": "Building a personal AI computer: on-device small models working with cloud frontier models, on-device agents, including in-car cockpit scenarios.",
+      "location": "Singapore",
+      "locationZh": "新加坡",
+      "typeZh": null,
+      "typeEn": null,
+      "salary": null,
+      "descZh": "负责下一代车载 SoC 的 bootloader（BootROM、BL2、BL31、U-Boot）与 BSP，包括镜像烧录、固件升级，以及启动性能与稳定性优化。",
+      "descEn": "The bootloader (BootROM, BL2, BL31, U-Boot) and BSP of a next-generation in-vehicle SoC, including image flashing, firmware upgrades, and boot performance and stability optimization.",
+      "requirementsZh": [
+        "本科及以上学历",
+        "5 年以上 bootloader、系统初始化或固件升级经验"
+      ],
+      "requirementsEn": [
+        "Bachelor's degree or above",
+        "5+ years of experience with bootloaders, system initialization or firmware upgrades"
+      ],
+      "niceZh": [],
+      "niceEn": [],
+      "tags": [
+        "Bootloader",
+        "BSP",
+        "U-Boot",
+        "ATF",
+        "ARM64",
+        "Firmware Upgrade",
+        "Embedded"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": null,
+      "trending": false,
+      "logo": null
+    },
+    {
+      "id": "acrab-automotive-wireless",
+      "titleZh": "车载无线通信工程师（Wi-Fi/BT/GNSS/Telephony/UWB/Network）",
+      "titleEn": "Automotive Wireless Communication Engineer (Wi-Fi/BT/GNSS/Telephony/UWB/Network)",
+      "company": "Acrab AI",
+      "companyUrl": null,
+      "companyBlurbZh": "做个人 AI 计算机：端侧小模型与云端前沿模型协同、端侧 agent，应用场景包括车载座舱。",
+      "companyBlurbEn": "Building a personal AI computer: on-device small models working with cloud frontier models, on-device agents, including in-car cockpit scenarios.",
+      "location": "Singapore",
+      "locationZh": "新加坡",
+      "typeZh": null,
+      "typeEn": null,
+      "salary": null,
+      "descZh": "负责结合座舱与驾驶功能的下一代车载平台的无线通信软件与协议栈（Wi-Fi、蓝牙、GNSS、4G/5G、UWB、车载网络）的架构、开发、系统集成与性能优化。",
+      "descEn": "Architecture, development, system integration and performance optimization of wireless communication software and protocol stacks (Wi-Fi, Bluetooth, GNSS, 4G/5G, UWB, in-vehicle networking) for a next-generation in-vehicle platform that combines cockpit and driving functions.",
+      "requirementsZh": [
+        "本科及以上学历",
+        "5 年以上通信产品和 C 开发经验"
+      ],
+      "requirementsEn": [
+        "Bachelor's degree or above",
+        "5+ years of experience in communication products and C development"
+      ],
+      "niceZh": [],
+      "niceEn": [],
+      "tags": [
+        "Wi-Fi",
+        "Bluetooth",
+        "GNSS",
+        "4G/5G",
+        "UWB",
+        "Protocol Stack",
+        "Linux Networking",
+        "Automotive"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": null,
+      "trending": false,
+      "logo": null
+    },
+    {
       "id": "acrab-high-speed-interface",
       "titleZh": "高速接口（PCIe/USB）软件工程师",
       "titleEn": "High-Speed Interface (PCIe/USB) Software Engineer",
