@@ -2,6 +2,45 @@
   "updatedAt": "2026-12-09",
   "jobs": [
     {
+      "id": "alibaba-cloud-hk-strategic-marketing",
+      "titleZh": "战略市场经理（香港）",
+      "titleEn": "Strategic Marketing Manager (Hong Kong)",
+      "company": "Alibaba Cloud",
+      "companyUrl": null,
+      "companyBlurbZh": "阿里云智能",
+      "companyBlurbEn": "Alibaba Cloud Intelligence",
+      "location": "Hong Kong",
+      "locationZh": "香港",
+      "typeZh": "全职",
+      "typeEn": "Full-time",
+      "salary": null,
+      "descZh": "面向香港政府及公共部门市场：高层关系建设、行业协会与生态合作、智慧城市 / AI / 数据治理主题营销、企业社会责任与教育合作，并为销售提供采购与决策链洞察。",
+      "descEn": "Targets the Hong Kong government and public-sector market: senior relationship building, industry associations and ecosystem partnerships, smart city / AI / data governance themed marketing, CSR and education partnerships, and providing sales with procurement and decision-chain insights.",
+      "requirementsZh": [
+        "10 年以上香港战略市场、政府关系或 BD 经验",
+        "粤语、英语和普通话流利"
+      ],
+      "requirementsEn": [
+        "10+ years of Hong Kong strategic marketing, government relations or BD experience",
+        "Fluent Cantonese, English and Mandarin"
+      ],
+      "niceZh": [],
+      "niceEn": [],
+      "tags": [
+        "Government Relations",
+        "Strategic Marketing",
+        "Public Sector",
+        "Cloud",
+        "BD",
+        "Cantonese"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": null,
+      "trending": false,
+      "logo": null
+    },
+    {
       "id": "bylabs-principal-developer-platform",
       "titleZh": "首席开发者平台工程师（金融云）",
       "titleEn": "Principal Developer Platform Engineer (Financial Cloud)",
