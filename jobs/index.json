@@ -1,6 +1,43 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "jobs": [
+    {
+      "id": "momenta-bd-director",
+      "titleZh": "商务拓展总监（Business Development Director）",
+      "titleEn": "Business Development Director",
+      "company": "Momenta",
+      "companyUrl": null,
+      "companyBlurbZh": "Physical AI 公司，为全球车企提供量产自动驾驶方案。",
+      "companyBlurbEn": "Physical AI company providing mass-production autonomous driving solutions to automakers worldwide.",
+      "location": "Seoul / Toyota City / Minato (Tokyo) / Kyoto / Utsunomiya / Sunnyvale, CA, USA",
+      "locationZh": "首尔 / 丰田市 / 东京港区 / 京都市 / 宇都宫市 / 美国森尼韦尔（湾区）",
+      "typeZh": null,
+      "typeEn": null,
+      "salary": null,
+      "descZh": "负责与当地领先车企及 Tier 1 供应商建立高层合作；推动智能/自动驾驶方案的商务谈判、RFQ 与定点，从 POC 到量产；开拓当地新业务与生态合作伙伴。",
+      "descEn": "Leads senior-level partnerships with local leading automakers and Tier 1 suppliers; drives commercial negotiations, RFQs and nominations for intelligent/autonomous driving solutions, from POC through mass production; develops new local business and ecosystem partners.",
+      "requirementsZh": [
+        "10 年以上汽车业务、大客户或战略经验"
+      ],
+      "requirementsEn": [
+        "10+ years of automotive business, key account or strategy experience"
+      ],
+      "niceZh": [],
+      "niceEn": [],
+      "tags": [
+        "Business Development",
+        "Automotive",
+        "Autonomous Driving",
+        "ADAS",
+        "OEM",
+        "Key Account"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": null,
+      "trending": false,
+      "logo": null
+    },
     {
       "id": "alibaba-cloud-hk-strategic-marketing",
       "titleZh": "战略市场经理（香港）",
