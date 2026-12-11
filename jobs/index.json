@@ -1,6 +1,80 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "jobs": [
+    {
+      "id": "infuel-ai-senior-bdr",
+      "titleZh": "高级商务拓展代表（Senior Business Development Representative）",
+      "titleEn": "Senior Business Development Representative",
+      "company": "Infuel AI",
+      "companyUrl": null,
+      "companyBlurbZh": "构建面向新一代 AI 智能体与模型的自进化推理基础设施，让 AI 系统从生产交互中持续学习，提升任务成功率并降低推理成本与延迟。",
+      "companyBlurbEn": "Builds self-evolving inference infrastructure for next-generation AI agents and models, enabling AI systems to learn continuously from production interactions to improve task success rates and reduce inference cost and latency.",
+      "location": "United States (San Francisco Bay Area preferred; open to relocation)",
+      "locationZh": "美国（旧金山湾区优先，支持搬迁）",
+      "typeZh": "全职",
+      "typeEn": "Full-time",
+      "salary": "$110k–$160k",
+      "descZh": "负责 AI 基础设施产品的 B2B 企业销售全周期、开拓 AI-native 与企业客户、建立 neocloud/GPU 云/推理平台生态合作，并与创始团队共同参与产品定位、定价与商业化。",
+      "descEn": "Owns the full-cycle B2B enterprise sales process for AI infrastructure products, develops AI-native and enterprise accounts, builds ecosystem partnerships with neoclouds, GPU clouds and inference platforms, and collaborates with the founding team on product positioning, pricing and commercialization.",
+      "requirementsZh": [
+        "4 年以上科技公司 B2B 销售、BD 或 GTM 经验"
+      ],
+      "requirementsEn": [
+        "4+ years of B2B sales, BD or GTM experience at technology companies"
+      ],
+      "niceZh": [],
+      "niceEn": [],
+      "tags": [
+        "Enterprise Sales",
+        "GTM",
+        "Business Development",
+        "AI Infrastructure",
+        "Neocloud",
+        "B2B"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": null,
+      "trending": false,
+      "logo": null
+    },
+    {
+      "id": "infuel-ai-product-manager",
+      "titleZh": "AI 产品经理（AI Product Manager）",
+      "titleEn": "AI Product Manager",
+      "company": "Infuel AI",
+      "companyUrl": null,
+      "companyBlurbZh": "构建面向新一代 AI 智能体与模型的自进化推理基础设施，让 AI 系统从生产交互中持续学习，提升任务成功率并降低推理成本与延迟。",
+      "companyBlurbEn": "Builds self-evolving inference infrastructure for next-generation AI agents and models, enabling AI systems to learn continuously from production interactions to improve task success rates and reduce inference cost and latency.",
+      "location": "United States (San Francisco Bay Area preferred; open to relocation)",
+      "locationZh": "美国（旧金山湾区优先，支持搬迁）",
+      "typeZh": "全职",
+      "typeEn": "Full-time",
+      "salary": "$140k–$220k",
+      "descZh": "Hands-on IC，直接与创始人、研究、工程及 BD 团队合作，从 0 到 1 定义自进化推理基础设施与 Agentic AI 产品，负责 API/SDK/dashboard 设计、客户试点及 usage-based 定价与商业化。",
+      "descEn": "Hands-on IC working directly with founders, research, engineering and BD teams to define self-evolving inference infrastructure and Agentic AI products from 0 to 1, owning API/SDK/dashboard design, customer pilots, and usage-based pricing and commercialization.",
+      "requirementsZh": [
+        "3 年以上技术产品/PM 经验，具备 AI/ML 与开发者工作流技术深度"
+      ],
+      "requirementsEn": [
+        "3+ years of technical product/PM experience with technical depth in AI/ML and developer workflows"
+      ],
+      "niceZh": [],
+      "niceEn": [],
+      "tags": [
+        "AI Product Manager",
+        "AI Infrastructure",
+        "Agentic AI",
+        "Developer Platform",
+        "B2B AI",
+        "0-to-1"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": null,
+      "trending": false,
+      "logo": null
+    },
     {
       "id": "momenta-bd-director",
       "titleZh": "商务拓展总监（Business Development Director）",
