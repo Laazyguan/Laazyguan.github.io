@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-14",
   "jobs": [
+    {
+      "id": "acrab-investor-relations-senior",
+      "titleZh": "投资者关系高级专员",
+      "titleEn": "Senior Investor Relations Specialist",
+      "company": "Acrab AI",
+      "companyUrl": null,
+      "companyBlurbZh": "做个人 AI 计算机：端侧小模型与云端前沿模型协同、端侧 agent，应用场景包括车载座舱。",
+      "companyBlurbEn": "Building a personal AI computer: on-device small models working with cloud frontier models, on-device agents, including in-car cockpit scenarios.",
+      "location": "Singapore",
+      "locationZh": "新加坡",
+      "typeZh": null,
+      "typeEn": null,
+      "salary": null,
+      "descZh": "负责公司一级市场 VC/PE、产业资本等投资人的日常对接与维护，推进阶段性股权融资，打磨商业计划书、财务模型和投资问答，跟踪 AI 芯片及硬科技行业投融资动态，并执行路演与机构调研。",
+      "descEn": "Manages day-to-day relationships with the company's primary-market investors, including VC/PE and corporate investors; drives equity financing rounds; refines the business plan, financial model and investor Q&A; tracks investment and financing trends in AI chips and hard tech; and runs roadshows and institutional due-diligence visits.",
+      "requirementsZh": [
+        "本科及以上",
+        "5-10 年一级市场相关经验，有 VC/PE、产业资本投资人资源",
+        "须有甲方企业侧融资经历和美元基金体系经历",
+        "英语可作为工作语言",
+        "能独立撰写 BP 和财务模型"
+      ],
+      "requirementsEn": [
+        "Bachelor's degree or above",
+        "5–10 years of primary-market experience, with investor networks among VC/PE and corporate investors",
+        "Prior fundraising experience on the company side and experience within the USD-fund ecosystem",
+        "English as a working language",
+        "Able to write business plans and financial models independently"
+      ],
+      "niceZh": [
+        "海外名校",
+        "硬科技/半导体/AI 背景"
+      ],
+      "niceEn": [
+        "Degree from a top overseas university",
+        "Background in hard tech, semiconductors or AI"
+      ],
+      "tags": [
+        "Investor Relations",
+        "Primary Market Fundraising",
+        "VC/PE",
+        "USD Funds",
+        "Business Plan",
+        "Financial Modeling",
+        "AI Chips"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": null,
+      "trending": false,
+      "logo": null
+    },
     {
       "id": "infuel-ai-senior-bdr",
       "titleZh": "高级商务拓展代表（Senior Business Development Representative）",
