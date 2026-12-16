@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "jobs": [
+    {
+      "id": "dexmate-gear-transmission",
+      "titleZh": "机器人齿轮与传动工程师",
+      "titleEn": "Gear and Transmission Engineer, Robotics",
+      "company": "Dexmate",
+      "companyUrl": "https://dexmate.com",
+      "companyBlurbZh": "统一 Physical AI 平台 + 双臂移动机器人 Vega。",
+      "companyBlurbEn": "Unified Physical AI platform + dual-arm mobile robot Vega.",
+      "location": "Fremont, CA · Onsite",
+      "locationZh": "加州 Fremont · 现场办公",
+      "typeZh": "全职 · OnSite",
+      "typeEn": "Full-time · Onsite",
+      "salary": "$150K–$250K",
+      "descZh": "为机器人执行器设计紧凑、高效、耐用的传动，负责齿轮与传力路径设计，把分析预测和硬件测试对上，并与执行器和制造工程师一起达到背隙、刚度、寿命和量产质量要求。",
+      "descEn": "Design compact, efficient and durable transmissions for robot actuators; own gearing and load-path design, match analytical predictions with hardware testing, and work with actuator and manufacturing engineers to meet backlash, stiffness, life and production-quality requirements.",
+      "requirementsZh": [
+        "在至少一种相关齿轮传动类型（如行星、谐波或摆线齿轮）上有设计和验证经验",
+        "扎实掌握齿轮几何、接触力学、轴承、润滑以及疲劳或磨损机理",
+        "熟练使用 KISSsoft、Romax、MASTA 或同等的齿轮分析流程，以及 CAD 和公差分析",
+        "有将分析结果转化为制造出的硬件，并利用检测或测试证据改进设计的经验"
+      ],
+      "requirementsEn": [
+        "Demonstrated design and validation experience in at least one relevant geared transmission family, such as planetary, strain-wave or cycloidal gearing",
+        "Strong fundamentals in gear geometry, contact mechanics, bearings, lubrication and fatigue or wear mechanisms",
+        "Proficiency with KISSsoft, Romax, MASTA or an equivalent gear-analysis workflow, plus CAD and tolerance analysis",
+        "Experience turning analysis into manufactured hardware and using inspection or test evidence to improve the design"
+      ],
+      "niceZh": [
+        "有直接的谐波或摆线齿轮设计经验（不要求两者兼备）",
+        "有低背隙、高刚度或高扭矩密度的机器人及精密伺服传动经验",
+        "有齿轮计量、噪声与振动测试、加速寿命测试或供应商工艺开发经验"
+      ],
+      "niceEn": [
+        "Direct strain-wave or cycloidal design experience; expertise in both is not required",
+        "Experience with low-backlash, high-stiffness or high torque-density robot and precision servo transmissions",
+        "Experience with gear metrology, noise and vibration testing, accelerated life testing or supplier process development"
+      ],
+      "tags": [
+        "planetary gear",
+        "strain-wave",
+        "cycloidal",
+        "gear geometry",
+        "KISSsoft / Romax / MASTA",
+        "CAD",
+        "tolerance analysis",
+        "bearings",
+        "lubrication"
+      ],
+      "applyHintZh": "通过本页投递。",
+      "applyHintEn": "Apply via this page.",
+      "externalUrl": "https://jobs.ashbyhq.com/dexmate/3147018b-2aeb-444c-ad32-5a06f16677ba",
+      "trending": false,
+      "logo": "assets/companies/dexmate.png"
+    },
     {
       "id": "hedra-swe-distributed-systems",
       "titleZh": "高级/主任软件工程师（分布式系统）",
