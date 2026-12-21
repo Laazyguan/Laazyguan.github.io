@@ -1,6 +1,142 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-21",
   "jobs": [
+    {
+      "id": "inferact-mts-amd-gpu-kernel-sf",
+      "titleZh": "技术研究员（AMD GPU 算子与内核工程）",
+      "titleEn": "Member of Technical Staff, AMD GPU Kernel Engineering",
+      "company": "Inferact",
+      "companyUrl": "https://inferact.ai/",
+      "companyBlurbZh": "Inferact 致力于推动 vLLM 成为全球 AI 推理引擎，通过让推理更便宜、更快来加速 AI 进步。",
+      "companyBlurbEn": "Inferact's mission is to grow vLLM as the world's AI inference engine and accelerate AI progress by making inference cheaper and faster.",
+      "location": "San Francisco, CA (On-site; US Remote considered for exceptional candidates)",
+      "locationZh": "美国 旧金山（现场办公；特别优秀可考虑美国远程）",
+      "typeZh": "全职",
+      "typeEn": "Full-time",
+      "salary": "$200K–$400K + equity",
+      "descZh": "负责 vLLM 在 AMD GPU（如 MI300 系列）生态上的底层 kernel 设计与性能优化，涵盖 attention、GEMM、MoE、sampling、KV cache、低精度量化（FP8/MXFP4）与通信密集型算子。",
+      "descEn": "Design and optimize low-level kernels for vLLM on the AMD GPU ecosystem (such as the MI300 series), covering attention, GEMM, MoE, sampling, KV cache, low-precision quantization (FP8/MXFP4), and communication-heavy operators.",
+      "requirementsZh": [
+        "计算机科学、工程、系统、机器学习或类似专业的学士学位，或同等经验",
+        "有使用 HIP、Triton、CUDA、CK 或类似 kernel 语言设计和实现 GPU kernel 的实操经验",
+        "有使用 ROCm、HIP、Triton、CK、AITER 或类似 AMD 生态工具优化 AMD GPU 工作负载的实操经验",
+        "深入理解 AMD GPU 的执行方式、内存行为、工具链、kernel 性能以及后端特定的性能约束",
+        "有优化 attention、GEMM、sampling、KV cache、融合 kernel 或通信密集型 kernel 等 ML kernel 的经验",
+        "扎实的性能分析与基准测试能力，能利用测量数据、硬件计数器、正确性测试和可复现的基准测试指导优化工作"
+      ],
+      "requirementsEn": [
+        "Bachelor's degree or equivalent experience in computer science, engineering, systems, machine learning, or similar",
+        "Hands-on experience designing and implementing GPU kernels in HIP, Triton, CUDA, CK, or a similar kernel language",
+        "Hands-on experience optimizing AMD GPU workloads using ROCm, HIP, Triton, CK, AITER, or similar AMD ecosystem tools",
+        "Deep understanding of AMD GPU execution, memory behavior, toolchains, kernel performance, and backend-specific performance constraints",
+        "Experience optimizing ML kernels such as attention, GEMM, sampling, KV cache, fused kernels, or communication-heavy kernels",
+        "Strong performance profiling and benchmarking skills, with the ability to use measurements, hardware counters, correctness tests, and reproducible benchmarks to guide optimization work"
+      ],
+      "niceZh": [
+        "有 vLLM、SGLang、TensorRT-LLM、基于 ROCm 的推理服务或其他 LLM 推理系统经验",
+        "熟悉生产推理系统中的 batching、KV cache、解码、服务权衡和后端性能约束",
+        "有 Triton、MLIR、LLVM、CK、AITER、HIP 或其他 kernel DSL 和后端库等编译器与 kernel 技术经验",
+        "了解 INT8、FP8、混合精度或 AMD 硬件特定数值格式等量化方法，包括精度与性能的权衡",
+        "有构建系统性能量化模型（如 roofline 分析、仿真或硬件微基准测试）并用其指导 kernel 工作的经验",
+        "加分项：为 vLLM、ROCm、HIP、Triton、CK、AITER、PyTorch、编译器项目或其他开源 ML 基础设施做过贡献",
+        "加分项：构建过 AMD GPU 基准测试基础设施，或针对加速器工作负载的自动化性能回归检测",
+        "加分项：直接与 AMD、加速器平台团队或早期访问计划合作，交付过后端、编译器或推理性能改进"
+      ],
+      "niceEn": [
+        "Experience with vLLM, SGLang, TensorRT-LLM, ROCm-based serving, or other LLM inference systems",
+        "Familiarity with batching, KV cache, decoding, serving tradeoffs, and backend performance constraints in production inference systems",
+        "Experience with compiler and kernel technologies such as Triton, MLIR, LLVM, CK, AITER, HIP, or other kernel DSLs and backend libraries",
+        "Knowledge of quantization methods such as INT8, FP8, mixed precision, or AMD hardware-specific numeric formats, including accuracy and performance tradeoffs",
+        "Experience building quantitative models of system performance, such as roofline analysis, simulation, or hardware microbenchmarking, and using them to guide kernel work",
+        "Bonus: contributed to vLLM, ROCm, HIP, Triton, CK, AITER, PyTorch, compiler projects, or other open-source ML infrastructure",
+        "Bonus: built AMD GPU benchmarking infrastructure or automated performance regression detection for accelerator workloads",
+        "Bonus: worked directly with AMD, accelerator platform teams, or early-access programs to ship backend, compiler, or inference performance improvements"
+      ],
+      "tags": [
+        "AMD GPU",
+        "ROCm",
+        "HIP",
+        "Triton",
+        "Composable Kernel (CK)",
+        "AITER",
+        "vLLM",
+        "GPU Kernels",
+        "Performance Profiling"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": "https://jobs.ashbyhq.com/inferact/1d87c80a-0e58-4745-a51f-8bd48bc73ca8",
+      "trending": false,
+      "logo": null
+    },
+    {
+      "id": "inferact-mts-amd-gpu-kernel-sg",
+      "titleZh": "技术研究员（AMD GPU 算子与内核工程）",
+      "titleEn": "Member of Technical Staff, AMD GPU Kernel Engineering",
+      "company": "Inferact",
+      "companyUrl": "https://inferact.ai/",
+      "companyBlurbZh": "Inferact 致力于推动 vLLM 成为全球 AI 推理引擎，通过让推理更便宜、更快来加速 AI 进步。",
+      "companyBlurbEn": "Inferact's mission is to grow vLLM as the world's AI inference engine and accelerate AI progress by making inference cheaper and faster.",
+      "location": "Singapore (On-site)",
+      "locationZh": "新加坡（现场办公）",
+      "typeZh": "全职",
+      "typeEn": "Full-time",
+      "salary": "S$200K–S$400K + equity",
+      "descZh": "负责 vLLM 在 AMD GPU（如 MI300 系列）生态上的底层 kernel 设计与性能优化，涵盖 attention、GEMM、MoE、sampling、KV cache、低精度量化（FP8/MXFP4）与通信密集型算子（新加坡现场岗）。",
+      "descEn": "Design and optimize low-level kernels for vLLM on the AMD GPU ecosystem (such as the MI300 series), covering attention, GEMM, MoE, sampling, KV cache, low-precision quantization (FP8/MXFP4), and communication-heavy operators (on-site role in Singapore).",
+      "requirementsZh": [
+        "计算机科学、工程、系统、机器学习或类似专业的学士学位，或同等经验",
+        "有使用 HIP、Triton、CUDA、CK 或类似 kernel 语言设计和实现 GPU kernel 的实操经验",
+        "有使用 ROCm、HIP、Triton、CK、AITER 或类似 AMD 生态工具优化 AMD GPU 工作负载的实操经验",
+        "深入理解 AMD GPU 的执行方式、内存行为、工具链、kernel 性能以及后端特定的性能约束",
+        "有优化 attention、GEMM、sampling、KV cache、融合 kernel 或通信密集型 kernel 等 ML kernel 的经验",
+        "扎实的性能分析与基准测试能力，能利用测量数据、硬件计数器、正确性测试和可复现的基准测试指导优化工作"
+      ],
+      "requirementsEn": [
+        "Bachelor's degree or equivalent experience in computer science, engineering, systems, machine learning, or similar",
+        "Hands-on experience designing and implementing GPU kernels in HIP, Triton, CUDA, CK, or a similar kernel language",
+        "Hands-on experience optimizing AMD GPU workloads using ROCm, HIP, Triton, CK, AITER, or similar AMD ecosystem tools",
+        "Deep understanding of AMD GPU execution, memory behavior, toolchains, kernel performance, and backend-specific performance constraints",
+        "Experience optimizing ML kernels such as attention, GEMM, sampling, KV cache, fused kernels, or communication-heavy kernels",
+        "Strong performance profiling and benchmarking skills, with the ability to use measurements, hardware counters, correctness tests, and reproducible benchmarks to guide optimization work"
+      ],
+      "niceZh": [
+        "有 vLLM、SGLang、TensorRT-LLM、基于 ROCm 的推理服务或其他 LLM 推理系统经验",
+        "熟悉生产推理系统中的 batching、KV cache、解码、服务权衡和后端性能约束",
+        "有 Triton、MLIR、LLVM、CK、AITER、HIP 或其他 kernel DSL 和后端库等编译器与 kernel 技术经验",
+        "了解 INT8、FP8、混合精度或 AMD 硬件特定数值格式等量化方法，包括精度与性能的权衡",
+        "有构建系统性能量化模型（如 roofline 分析、仿真或硬件微基准测试）并用其指导 kernel 工作的经验",
+        "加分项：为 vLLM、ROCm、HIP、Triton、CK、AITER、PyTorch、编译器项目或其他开源 ML 基础设施做过贡献",
+        "加分项：构建过 AMD GPU 基准测试基础设施，或针对加速器工作负载的自动化性能回归检测",
+        "加分项：直接与 AMD、加速器平台团队或早期访问计划合作，交付过后端、编译器或推理性能改进"
+      ],
+      "niceEn": [
+        "Experience with vLLM, SGLang, TensorRT-LLM, ROCm-based serving, or other LLM inference systems",
+        "Familiarity with batching, KV cache, decoding, serving tradeoffs, and backend performance constraints in production inference systems",
+        "Experience with compiler and kernel technologies such as Triton, MLIR, LLVM, CK, AITER, HIP, or other kernel DSLs and backend libraries",
+        "Knowledge of quantization methods such as INT8, FP8, mixed precision, or AMD hardware-specific numeric formats, including accuracy and performance tradeoffs",
+        "Experience building quantitative models of system performance, such as roofline analysis, simulation, or hardware microbenchmarking, and using them to guide kernel work",
+        "Bonus: contributed to vLLM, ROCm, HIP, Triton, CK, AITER, PyTorch, compiler projects, or other open-source ML infrastructure",
+        "Bonus: built AMD GPU benchmarking infrastructure or automated performance regression detection for accelerator workloads",
+        "Bonus: worked directly with AMD, accelerator platform teams, or early-access programs to ship backend, compiler, or inference performance improvements"
+      ],
+      "tags": [
+        "AMD GPU",
+        "ROCm",
+        "HIP",
+        "Triton",
+        "Composable Kernel (CK)",
+        "AITER",
+        "vLLM",
+        "GPU Kernels",
+        "Performance Profiling"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": "https://jobs.ashbyhq.com/inferact/b96d4f8b-257b-4a82-8975-57e7fd885d87",
+      "trending": false,
+      "logo": null
+    },
     {
       "id": "inferact-mts-supercomputing-sf",
       "titleZh": "技术研究员（超算基础设施）",
