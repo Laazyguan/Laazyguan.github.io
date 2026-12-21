@@ -4455,7 +4455,7 @@
       "locationZh": "旧金山湾区",
       "typeZh": "全职",
       "typeEn": "Full-time",
-      "salary": null,
+      "salary": "Top of market — cash on par with leading public tech companies + highly competitive equity",
       "descZh": "主导 AI 云产品的前端工程，与客户、设计师和后端工程师合作，把新工作流从原型做到生产；建设共享组件与数据模式，让其他工程师能一致地扩展功能；在用量增长时保持应用快速且可访问，测量浏览器性能并及时发现核心工作流中的回归。",
       "descEn": "Lead frontend engineering for the AI cloud product, working with customers, designers and backend engineers to take new workflows from prototype to production; build the shared components and data patterns that let other engineers extend features consistently; keep the application fast and accessible as usage grows, measuring performance in the browser and catching regressions in core workflows.",
       "requirementsZh": [
