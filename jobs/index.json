@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "jobs": [
+    {
+      "id": "heliant-swe-inference",
+      "titleZh": "软件工程师（推理）",
+      "titleEn": "Software Engineer, Inference",
+      "company": "Heliant",
+      "companyUrl": null,
+      "companyBlurbZh": "正在打造专为 AI 与智能体负载构建的自主云，从能源与物理基础设施到算力、存储、网络、推理和训练整栈优化。",
+      "companyBlurbEn": "Building an autonomous cloud purpose-built for AI and agentic workloads, optimizing the full stack from energy and physical infrastructure to compute, storage, networking, inference and training.",
+      "location": "San Francisco Bay Area",
+      "locationZh": "旧金山湾区",
+      "typeZh": "全职",
+      "typeEn": "Full-time",
+      "salary": null,
+      "descZh": "负责在严格延迟与可靠性 SLA 下，为企业生产负载提供最先进的开源权重模型（含大型 MoE 模型）推理服务，覆盖推理运行时优化（量化、宽专家并行、定制投机解码、GPU 算子与 kernel 优化）及专用模型服务平台（冷启动、权重流式加载、自动扩缩容、多节点 GPU 故障恢复）。",
+      "descEn": "Serve state-of-the-art open-weight models, including large mixture-of-experts (MoE) models, for enterprise production workloads under strict latency and reliability SLAs, covering inference runtime optimization (quantization, wide expert parallelism, customized speculative decoding, GPU operator and kernel optimization) and dedicated model-serving platforms (cold starts, weight streaming, autoscaling, recovery from multi-node GPU failures).",
+      "requirementsZh": [
+        "有在严格延迟和可靠性 SLA 下部署生产级 LLM 推理的一手经验（核心推理或服务平台团队优先）",
+        "在推理运行时优化（量化、并行、投机解码、kernel/算子）或模型服务基础设施（冷启动、权重加载、路由、扩缩容、故障恢复）至少一个方向具备深度经验",
+        "有深入改造 vLLM、SGLang、TensorRT-LLM 等现代推理引擎或自研推理运行时的经验",
+        "深入理解 GPU 性能（显存带宽、KV cache 管理、batching、多卡通信）",
+        "精通 Python，并熟练掌握 C++、CUDA、Rust 或 Go 至少一种，有可靠生产系统交付记录",
+        "具备用 profiler、指标和基准测试定位性能与稳定性问题、在小团队端到端负责系统的能力"
+      ],
+      "requirementsEn": [
+        "Hands-on experience serving large language models in production under strict latency and reliability SLAs, ideally on a core inference or serving-platform team",
+        "Deep expertise in at least one area: inference runtime optimization (quantization, parallelism, speculative decoding, kernels and operators) or model-serving infrastructure (cold starts, weight loading, routing, autoscaling, failure recovery)",
+        "Experience working inside modern serving engines such as vLLM, SGLang, or TensorRT-LLM, or building custom inference runtimes",
+        "Strong understanding of GPU performance, including memory bandwidth, KV cache management, batching, and multi-GPU communication",
+        "Proficiency in Python and at least one of C++, CUDA, Rust, or Go, with a track record of shipping reliable production systems",
+        "Ability to diagnose performance and reliability problems with profilers, metrics, and benchmarks, and to own systems end to end in a small team"
+      ],
+      "niceZh": [
+        "多节点宽专家并行运行大型 MoE 模型经验；CUDA / Triton / CUTLASS 编写或调优 GPU kernel 经验",
+        "FP8/FP4 推理，或 EAGLE、Medusa 等投机解码经验；快速模型加载、权重流式加载、KV cache offloading 或 Serverless GPU 平台经验",
+        "熟悉多节点推理中的 NCCL、NVLink、InfiniBand 或 RDMA；有 vLLM、SGLang、TensorRT-LLM 等开源推理项目贡献"
+      ],
+      "niceEn": [
+        "Experience serving large MoE models with wide expert parallelism across multiple nodes; experience writing or tuning GPU kernels with CUDA, Triton, or CUTLASS",
+        "Experience with FP8 or FP4 inference, or with speculative decoding methods such as EAGLE or Medusa; experience with fast model loading, weight streaming, KV cache offloading, or serverless GPU platforms",
+        "Familiarity with NCCL, NVLink, InfiniBand, or RDMA in multi-node inference; contributions to open-source inference projects such as vLLM, SGLang, or TensorRT-LLM"
+      ],
+      "tags": [
+        "LLM Inference",
+        "vLLM",
+        "SGLang",
+        "TensorRT-LLM",
+        "MoE",
+        "CUDA",
+        "Triton",
+        "Python",
+        "C++",
+        "GPU Systems",
+        "Distributed Serving"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": null,
+      "trending": false,
+      "logo": null
+    },
     {
       "id": "inferact-mts-amd-gpu-kernel-sf",
       "titleZh": "技术研究员（AMD GPU 算子与内核工程）",
