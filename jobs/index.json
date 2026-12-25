@@ -4502,6 +4502,63 @@
       "externalUrl": null,
       "trending": true,
       "logo": null
+    },
+    {
+      "id": "heliant-product-designer",
+      "titleZh": "产品设计师",
+      "titleEn": "Product Designer",
+      "company": "Heliant",
+      "companyUrl": null,
+      "companyBlurbZh": "正在打造专为 AI 与智能体负载构建的自主云，从能源与物理基础设施到算力、存储、网络、推理和训练整栈优化。",
+      "companyBlurbEn": "Building an autonomous cloud purpose-built for AI and agentic workloads, optimizing the full stack from energy and physical infrastructure to compute, storage, networking, inference and training.",
+      "location": "San Francisco Bay Area",
+      "locationZh": "旧金山湾区",
+      "typeZh": "全职",
+      "typeEn": "Full-time",
+      "salary": null,
+      "descZh": "你将设计我们 AI 云的控制台和端到端用户体验。这是一个云平台而不是一个应用：难点在于每个页面背后的逻辑，从组织和权限到计费和配额。你将深入理解这些逻辑，然后与客户和工程师合作，把它转化为易于理解和操作的工作流。你将端到端设计控制台，包括客户如何开通、监控和管理算力、推理和训练资源；将复杂的业务逻辑转化为清晰的工作流，例如组织和项目层级、角色和权限，以及结合长期合同、按需用量、credits、配额和预算的计费；弄清每个用户是谁、被允许做什么、需要完成什么，涵盖管理员、工程师、审计人员和外部协作者；构建并维护设计系统，让组件、交互和文案在每个页面保持一致，包括用 AI 编程工具构建的页面；并快速制作原型，与客户和工程师一起测试，随着产品变化持续打磨。",
+      "descEn": "You will design the console and the end-to-end user experience of our AI cloud. This is a cloud platform rather than an app: the hard part is the logic behind each page, from organizations and permissions to billing and quotas. You will learn that logic in depth, then work with customers and engineers to turn it into workflows that are easy to understand and follow. You will design the console end to end, including how customers provision, monitor, and manage compute, inference, and training resources; turn complex business logic into clear workflows, such as organization and project hierarchies, roles and permissions, and billing that combines long-term contracts, on-demand usage, credits, quotas, and budgets; work out who each user is, what they are allowed to do, and what they need to get done, across administrators, engineers, auditors, and external collaborators; build and maintain the design system, keeping components, interactions, and wording consistent across every page, including pages built with AI coding tools; and prototype quickly, test with customers and engineers, and keep refining as the product changes.",
+      "requirementsZh": [
+        "有设计企业级或面向开发者产品的经验，例如云控制台、基础设施工具或管理与计费系统",
+        "出色的产品感觉。能学习复杂的技术领域，理解其背后的逻辑，并对用户工作流做出合理的决策",
+        "有已上线作品的作品集，能展示你如何让复杂系统变得易用",
+        "对细节和频繁迭代有耐心，能认同团队决策并继续推进",
+        "在设计和原型工作中经常使用 AI 工具"
+      ],
+      "requirementsEn": [
+        "Experience designing enterprise or developer-facing products, such as cloud consoles, infrastructure tools, or admin and billing systems",
+        "Strong product sense. You can learn a complex technical domain, understand the logic behind it, and make sound decisions about user workflows",
+        "A portfolio of shipped work that shows how you made a complex system easy to use",
+        "Patience with detail and frequent iteration, and the ability to commit to a team decision and move forward",
+        "Regular use of AI tools in your design and prototyping work"
+      ],
+      "niceZh": [
+        "有为 AI 云、公有云或类似基础设施平台做设计的经验",
+        "有身份与访问管理、用量计量、计费或可观测性产品的经验",
+        "能用代码制作原型，并与前端工程师紧密合作",
+        "有在早期公司从零搭建设计系统的经验"
+      ],
+      "niceEn": [
+        "Experience designing for an AI cloud, a public cloud, or a similar infrastructure platform",
+        "Experience with identity and access management, usage metering, billing, or observability products",
+        "Ability to prototype in code and work closely with frontend engineers",
+        "Experience building a design system from scratch at an early-stage company"
+      ],
+      "tags": [
+        "Product Design",
+        "Cloud Console",
+        "Developer Tools",
+        "Design Systems",
+        "Enterprise UX",
+        "IAM",
+        "Billing",
+        "AI Prototyping"
+      ],
+      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
+      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
+      "externalUrl": null,
+      "trending": false,
+      "logo": null
     }
   ]
 }
