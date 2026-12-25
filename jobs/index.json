@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-25",
   "jobs": [
     {
       "id": "heliant-swe-inference",
@@ -4496,59 +4496,6 @@
         "NCCL/MPI",
         "RDMA",
         "Go/Python"
-      ],
-      "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
-      "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
-      "externalUrl": null,
-      "trending": true,
-      "logo": null
-    },
-    {
-      "id": "heliant-swe-frontend",
-      "titleZh": "软件工程师（前端）",
-      "titleEn": "Software Engineer, Frontend",
-      "company": "Heliant",
-      "companyUrl": null,
-      "companyBlurbZh": "正在打造专为 AI 与智能体负载构建的自主云，从能源与物理基础设施到算力、存储、网络、推理和训练整栈优化。",
-      "companyBlurbEn": "Building an autonomous cloud purpose-built for AI and agentic workloads, optimizing the full stack from energy and physical infrastructure to compute, storage, networking, inference and training.",
-      "location": "San Francisco Bay Area",
-      "locationZh": "旧金山湾区",
-      "typeZh": "全职",
-      "typeEn": "Full-time",
-      "salary": "Top of market — cash on par with leading public tech companies + highly competitive equity",
-      "descZh": "主导 AI 云产品的前端工程，与客户、设计师和后端工程师合作，把新工作流从原型做到生产；建设共享组件与数据模式，让其他工程师能一致地扩展功能；在用量增长时保持应用快速且可访问，测量浏览器性能并及时发现核心工作流中的回归。",
-      "descEn": "Lead frontend engineering for the AI cloud product, working with customers, designers and backend engineers to take new workflows from prototype to production; build the shared components and data patterns that let other engineers extend features consistently; keep the application fast and accessible as usage grows, measuring performance in the browser and catching regressions in core workflows.",
-      "requirementsZh": [
-        "有交付拥有大量活跃用户的 Web 应用的业绩，并曾端到端负责重要产品模块，伴随产品增长持续改进",
-        "精通 JavaScript 或 TypeScript、React（或同类框架）以及底层 Web 平台，能在渲染、状态管理、HTML 和 CSS 方面做出合理选择",
-        "有在自己编写生产代码的同时带领其他工程师完成重大发布的经验，并能清楚解释所做的技术决策及其对用户的影响"
-      ],
-      "requirementsEn": [
-        "A track record of shipping web applications with a large, active customer base, having owned a significant part of a product through launch and continued improving it as adoption grew",
-        "Strong command of JavaScript or TypeScript, React or a comparable framework, and the underlying web platform, with sound judgment about rendering, state management, HTML and CSS",
-        "Experience guiding other engineers through a major release while writing production code, and the ability to explain a technical decision and the effect it had on users"
-      ],
-      "niceZh": [
-        "有为 B2B 云产品构建面向客户界面的经验",
-        "有带领前端经历快速增长，或主导旗舰级 Web 产品重大发布的经验",
-        "对广泛使用的前端库或开发者工具有实质性贡献，尤其是作为维护者或核心贡献者",
-        "有良好的交互与视觉设计品味，有公开产品、个人项目或获奖网站能展示如何让复杂任务变得简单"
-      ],
-      "niceEn": [
-        "Experience building customer-facing interfaces for a B2B cloud product",
-        "Experience guiding a frontend through rapid growth or leading a major release of a flagship web product",
-        "A substantial contribution to a widely adopted frontend library or developer tool, particularly as a maintainer or core contributor",
-        "An eye for interaction and visual design, shown through a public product, personal project, or award-winning site that demonstrates how you made a complex task feel simple"
-      ],
-      "tags": [
-        "JavaScript",
-        "TypeScript",
-        "React",
-        "HTML",
-        "CSS",
-        "Frontend",
-        "B2B Cloud",
-        "AI Cloud"
       ],
       "applyHintZh": "通过本页联系 Xuezheng（Jeffrey）投递，或发 LinkedIn。",
       "applyHintEn": "Apply via this page to Xuezheng (Jeffrey), or reach out on LinkedIn.",
